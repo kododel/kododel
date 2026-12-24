@@ -79,6 +79,19 @@ Telegram-боты, интеграции и автоматизацию рутин
 `Python` · `VK Long Poll API` · `SQLite`
 
 ---
+
+### 📰 [wp-telegram-notify](https://github.com/kododel/wp-telegram-notify) · Уведомления WordPress в Telegram
+
+Воркер читает WordPress REST API, находит новые публикации или заказы и отправляет администратору сообщение в Telegram. Работает по расписанию, хранит просмотренные id в SQLite.
+
+- следит за публикациями WordPress и заказами WooCommerce через REST API
+- присылает администратору сообщение в Telegram, без внешних зависимостей
+- помнит просмотренные id в SQLite и не дублирует уведомления
+- 38 тестов с поддельными WordPress и Telegram, работают офлайн
+
+`Python` · `WordPress REST API` · `Telegram Bot API` · `SQLite`
+
+---
 ## Как я работаю
 
 1. **Разбираю задачу.** Что на входе, что на выходе, где это запускается
